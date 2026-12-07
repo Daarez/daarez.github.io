@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -296,21 +296,22 @@
     <header>
       <div class="brand">DAAREZ <span>// LAB</span></div>
       <div class="lang-switch">
-        <button class="lang-btn active" onclick="setLang('ru')">RU</button>
+        <button class="lang-btn active" onclick="setLang('en')">EN</button>
+        <button class="lang-btn" onclick="setLang('ua')">UA</button>
         <button class="lang-btn" onclick="setLang('pl')">PL</button>
-        <button class="lang-btn" onclick="setLang('en')">EN</button>
+        <button class="lang-btn" onclick="setLang('ru')">RU</button>
       </div>
     </header>
 
     <section class="hero">
-      <div class="badge" data-i18n="badge">Доступен для проектов // Remote</div>
-      <h1 data-i18n="title">Интерактивные веб-приложения и AI-видеопродакшн</h1>
+      <div class="badge" data-i18n="badge">Available for projects // Remote</div>
+      <h1 data-i18n="title">Interactive Web Apps & AI Video Production</h1>
       <p class="subtitle" data-i18n="subtitle">
-        Создаю быстрые интерактивные веб-инструменты, кастомные карты и стилизованную 3D-анимацию с сохранением единого образа персонажей между сценами.
+        Building fast interactive web tools, custom map visualizations, and stylized 3D animation with strict character consistency across scenes.
       </p>
     </section>
 
-    <div class="section-title" data-i18n="projects_heading">Избранные проекты</div>
+    <div class="section-title" data-i18n="projects_heading">Featured Projects</div>
 
     <section class="projects-grid">
       <!-- Project 1: Atlas -->
@@ -320,9 +321,9 @@
         </a>
         <div class="card-body">
           <div class="card-tag" data-i18n="p1_tag">Interactive Web App</div>
-          <h2 data-i18n="p1_title">Исторический Атлас Мира</h2>
+          <h2 data-i18n="p1_title">Interactive Historical Atlas</h2>
           <p data-i18n="p1_desc">
-            Интерактивное веб-приложение с двумя синхронизированными картами, шкалой исторических эпох и мультиязычной базой городов. Позволяет сравнивать границы и государства прошлого с современной географией.
+            A dual-map web application with synchronized navigation, an era timeline slider, and a multilingual city database for comparing historical borders with modern geography.
           </p>
           <div class="tech-list">
             <span class="tech-pill">Leaflet / Maps</span>
@@ -330,7 +331,7 @@
             <span class="tech-pill">Multi-language</span>
           </div>
           <a href="https://daarez.github.io/atlas/" target="_blank" rel="noopener noreferrer" class="btn" data-i18n="open_btn">
-            Открыть проект →
+            Open Project →
           </a>
         </div>
       </article>
@@ -342,9 +343,9 @@
         </a>
         <div class="card-body">
           <div class="card-tag" data-i18n="p2_tag">AI Video & Interactive Quest</div>
-          <h2 data-i18n="p2_title">Хроники Принцессы Эмильки</h2>
+          <h2 data-i18n="p2_title">Chronicles of Princess Emilka</h2>
           <p data-i18n="p2_desc">
-            Интерактивный детективный кино-квест с выбором действий в стиле 3D-анимации Pixar/Disney. Сквозные персонажи сохраняют детали внешности и костюмов в каждом видеофрагменте и диалоге.
+            An interactive detective video quest with branching choices in a 3D Pixar/Disney aesthetic, maintaining strict character and outfit consistency across every scene.
           </p>
           <div class="tech-list">
             <span class="tech-pill">AI Video (Veo)</span>
@@ -352,7 +353,7 @@
             <span class="tech-pill">Interactive Story</span>
           </div>
           <a href="https://relaxed-puppy-dcdf49.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn" data-i18n="open_btn">
-            Открыть проект →
+            Open Project →
           </a>
         </div>
       </article>
@@ -360,8 +361,8 @@
 
     <section class="contact-box">
       <div class="contact-text">
-        <h3 data-i18n="contact_title">Обсудить задачу или прототип</h3>
-        <p data-i18n="contact_desc">Напишите напрямую — отвечу по срокам, формату и стоимости.</p>
+        <h3 data-i18n="contact_title">Discuss a project or prototype</h3>
+        <p data-i18n="contact_desc">Reach out directly — I will get back to you with timeline and pricing details.</p>
       </div>
       <div class="contact-links">
         <a href="mailto:daarez.dev@gmail.com" class="contact-btn">✉ daarez.dev@gmail.com</a>
@@ -376,20 +377,35 @@
 
   <script>
     const translations = {
-      ru: {
-        badge: "Доступен для проектов // Remote",
-        title: "Интерактивные веб-приложения и AI-видеопродакшн",
-        subtitle: "Создаю быстрые интерактивные веб-инструменты, кастомные карты и стилизованную 3D-анимацию с сохранением единого образа персонажей между сценами.",
-        projects_heading: "Избранные проекты",
+      en: {
+        badge: "Available for projects // Remote",
+        title: "Interactive Web Apps & AI Video Production",
+        subtitle: "Building fast interactive web tools, custom map visualizations, and stylized 3D animation with strict character consistency across scenes.",
+        projects_heading: "Featured Projects",
         p1_tag: "Interactive Web App",
-        p1_title: "Исторический Атлас Мира",
-        p1_desc: "Интерактивное веб-приложение с двумя синхронизированными картами, шкалой исторических эпох и мультиязычной базой городов. Позволяет сравнивать границы и государства прошлого с современной географией.",
+        p1_title: "Interactive Historical Atlas",
+        p1_desc: "A dual-map web application with synchronized navigation, an era timeline slider, and a multilingual city database for comparing historical borders with modern geography.",
         p2_tag: "AI Video & Interactive Quest",
-        p2_title: "Хроники Принцессы Эмильки",
-        p2_desc: "Интерактивный детективный кино-квест с выбором действий в стиле 3D-анимации Pixar/Disney. Сквозные персонажи сохраняют детали внешности и костюмов в каждом видеофрагменте и диалоге.",
-        open_btn: "Открыть проект →",
-        contact_title: "Обсудить задачу или прототип",
-        contact_desc: "Напишите напрямую — отвечу по срокам, формату и стоимости."
+        p2_title: "Chronicles of Princess Emilka",
+        p2_desc: "An interactive detective video quest with branching choices in a 3D Pixar/Disney aesthetic, maintaining strict character and outfit consistency across every scene.",
+        open_btn: "Open Project →",
+        contact_title: "Discuss a project or prototype",
+        contact_desc: "Reach out directly — I will get back to you with timeline and pricing details."
+      },
+      ua: {
+        badge: "Відкритий до проєктів // Remote",
+        title: "Інтерактивні веб-додатки та AI-відеопродакшн",
+        subtitle: "Створюю швидкі інтерактивні веб-інструменти, кастомні карти та стилізовану 3D-анімацію зі збереженням єдиного образу персонажів між сценами.",
+        projects_heading: "Вибрані проєкти",
+        p1_tag: "Interactive Web App",
+        p1_title: "Історичний Атлас Світу",
+        p1_desc: "Інтерактивний веб-додаток із двома синхронізованими картами, шкалою історичних епох та багатомовною базою міст. Дозволяє порівнювати кордони й держави минулого із сучасною географією.",
+        p2_tag: "AI Video & Interactive Quest",
+        p2_title: "Хроніки Принцеси Емільки",
+        p2_desc: "Інтерактивний детективний кіно-квест із вибором дій у стилі 3D-анімації Pixar/Disney. Наскрізні персонажі зберігають деталі зовнішності та костюмів у кожному відеофрагменті й діалозі.",
+        open_btn: "Відкрити проєкт →",
+        contact_title: "Обговорити завдання або прототип",
+        contact_desc: "Напишіть напряму — відповім щодо термінів, формату та вартості."
       },
       pl: {
         badge: "Dostępny do projektów // Remote",
@@ -406,24 +422,25 @@
         contact_title: "Porozmawiajmy o projekcie",
         contact_desc: "Napisz bezpośrednio — szybko wrócę z wyceną i propozycją realizacji."
       },
-      en: {
-        badge: "Available for projects // Remote",
-        title: "Interactive Web Apps & AI Video Production",
-        subtitle: "Building fast interactive web tools, custom map visualizations, and stylized 3D animation with strict character consistency across scenes.",
-        projects_heading: "Featured Projects",
+      ru: {
+        badge: "Доступен для проектов // Remote",
+        title: "Интерактивные веб-приложения и AI-видеопродакшн",
+        subtitle: "Создаю быстрые интерактивные веб-инструменты, кастомные карты и стилизованную 3D-анимацию с сохранением единого образа персонажей между сценами.",
+        projects_heading: "Избранные проекты",
         p1_tag: "Interactive Web App",
-        p1_title: "Interactive Historical Atlas",
-        p1_desc: "A dual-map web application with synchronized navigation, an era timeline slider, and a multilingual city database for comparing historical borders with modern geography.",
+        p1_title: "Исторический Атлас Мира",
+        p1_desc: "Интерактивное веб-приложение с двумя синхронизированными картами, шкалой исторических эпох и мультиязычной базой городов. Позволяет сравнивать границы и государства прошлого с современной географией.",
         p2_tag: "AI Video & Interactive Quest",
-        p2_title: "Chronicles of Princess Emilka",
-        p2_desc: "An interactive detective video quest with branching choices in a 3D Pixar/Disney aesthetic, maintaining strict character and outfit consistency across every scene.",
-        open_btn: "Open Project →",
-        contact_title: "Discuss a project or prototype",
-        contact_desc: "Reach out directly — I will get back to you with timeline and pricing details."
+        p2_title: "Хроники Принцессы Эмильки",
+        p2_desc: "Интерактивный детективный кино-квест с выбором действий в стиле 3D-анимации Pixar/Disney. Сквозные персонажи сохраняют детали внешности и костюмов в каждом видеофрагменте и диалоге.",
+        open_btn: "Открыть проект →",
+        contact_title: "Обсудить задачу или прототип",
+        contact_desc: "Напишите напрямую — отвечу по срокам, формату и стоимости."
       }
     };
 
     function setLang(lang) {
+      document.documentElement.lang = lang === 'ua' ? 'uk' : lang;
       document.querySelectorAll('.lang-btn').forEach(btn => {
         btn.classList.toggle('active', btn.textContent.toLowerCase() === lang);
       });
